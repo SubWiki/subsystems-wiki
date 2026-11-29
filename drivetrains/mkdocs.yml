@@ -68,12 +68,13 @@ extra_css:
 
 nav:
   - Overview: index.md
-  - Core Concepts:
-      - Gear Ratios (Speed vs. Torque): gear-ratios.md
-      - Wheels & Omni Configurations: wheels-and-omni.md
-      - Friction Reduction & Bracing: friction-and-bracing.md
-  - Drivetrain Types:
-      - Standard Tank Drive: tank-drive.md
+  - Choosing A Drivetrain Design:
+      - Game-Specific Requirements: requirements.md
+      - The Big Three Models: drivemodels.md
+  - Chassis Structure:
+      - Definitions: definitions.md
+      - Structure Basics: structure.md
+      - Connector Bracing: connector.md
 
 plugins:
   - search
