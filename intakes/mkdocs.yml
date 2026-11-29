@@ -4,8 +4,8 @@ site_url: https://subsystems-wiki.pages.dev/intakes/
 
 theme:
   name: material
-  icon:
-    logo: material/robot
+  logo: assets/favicon.png
+  favicon: assets/favicon.png
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
@@ -19,6 +19,7 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Switch to dark mode
+        
   features:
     - navigation.instant
     - navigation.instant.progress
