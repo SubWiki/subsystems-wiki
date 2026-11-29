@@ -4,64 +4,194 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404 — Page Not Found | Subsystems Wiki</title>
+  <link rel="icon" type="image/png" href="/drivetrains/assets/favicon.png">
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: #334155;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #3f51b5;
+      --accent-hover: #303f9f;
+      --badge-bg: #eef2ff;
+      --badge-text: #3730a3;
+      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2129;
+        --card-bg: #262a34;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #5c6bc0;
+        --accent-hover: #7986cb;
+        --badge-bg: rgba(92, 107, 192, 0.18);
+        --badge-text: #c5cae9;
+        --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
       color: var(--text);
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 1.5rem;
+      line-height: 1.6;
     }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      max-width: 480px;
+
+    .container {
+      max-width: 560px;
       width: 100%;
-      padding: 2rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow);
       text-align: center;
     }
-    .code {
-      font-size: 3.5rem;
-      font-weight: 800;
-      color: var(--accent);
-      line-height: 1;
-      margin-bottom: 0.5rem;
+
+    .code-badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
     }
-    h1 { font-size: 1.25rem; margin-bottom: 0.75rem; }
-    p { color: var(--muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 1.5rem; }
-    .links { display: flex; flex-direction: column; gap: 0.65rem; }
-    a {
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.65rem;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 2rem;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      text-align: left;
+    }
+
+    @media (max-width: 480px) {
+      .links-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .nav-card {
       display: block;
-      padding: 0.75rem 1rem;
-      background: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 8px;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .nav-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 6px 16px -4px rgba(63, 81, 181, 0.2);
+    }
+
+    .nav-card-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .nav-card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-note {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-note a {
       color: var(--accent);
       text-decoration: none;
-      font-weight: 600;
-      transition: background 0.15s ease;
     }
-    a:hover { background: rgba(56, 189, 248, 0.2); }
+
+    .footer-note a:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="code">404</div>
-    <h1>Page Not Found</h1>
-    <p>There is no wiki hosted at the root URL, or the page you requested does not exist.</p>
-  </div>
+  <main class="container">
+    <span class="code-badge">ERROR 404</span>
+    <h1>Subsystem Not Found</h1>
+    <p>
+      The root domain and invalid routes do not host documentation directly.
+      Choose a subsystem book below to jump into the VEX IQ engineering guides.
+    </p>
+
+    <div class="links-grid">
+      <a id="link-drivetrains" class="nav-card" href="/drivetrains/">
+        <div class="nav-card-title">
+          <span>Drivetrains</span>
+          <span>&rarr;</span>
+        </div>
+        <div class="nav-card-desc">Gear ratios, omni configurations, bracing &amp; tank drives.</div>
+      </a>
+
+      <a id="link-intakes" class="nav-card" href="/intakes/">
+        <div class="nav-card-title">
+          <span>Intakes</span>
+          <span>&rarr;</span>
+        </div>
+        <div class="nav-card-desc">Roller geometry, compression, flexing &amp; transfer mechanisms.</div>
+      </a>
+    </div>
+
+    <div class="footer-note">
+      Subsystems Wiki &middot;
+      <a id="env-switch" href="/beta/drivetrains/">Switch to Beta Staging</a>
+    </div>
+  </main>
+
+  <script>
+    // If the user hit a 404 under /beta/, keep them inside the /beta/ environment
+    if (window.location.pathname.startsWith('/beta')) {
+      document.getElementById('link-drivetrains').href = '/beta/drivetrains/';
+      document.getElementById('link-intakes').href = '/beta/intakes/';
+      const envSwitch = document.getElementById('env-switch');
+      envSwitch.href = '/drivetrains/';
+      envSwitch.textContent = 'Switch to Live Production';
+    }
+  </script>
 </body>
 </html>
