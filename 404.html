@@ -11,7 +11,7 @@
       --bg: #3f51b5;
       --card-bg: #ffffff;
       --text: rgba(0, 0, 0, 0.87);
-      --muted: rgba(0, 0, 0, 0.65);
+      --muted: rgba(0, 0, 0, 0.68);
       --border: rgba(0, 0, 0, 0.12);
       --accent: #3f51b5;
       --badge-bg: rgba(63, 81, 181, 0.12);
@@ -26,7 +26,7 @@
         --bg: #3f51b5;
         --card-bg: #262a34;
         --text: rgba(255, 255, 255, 0.92);
-        --muted: rgba(255, 255, 255, 0.7);
+        --muted: rgba(255, 255, 255, 0.72);
         --border: rgba(255, 255, 255, 0.12);
         --accent: #7986cb;
         --badge-bg: rgba(121, 134, 203, 0.2);
@@ -77,8 +77,8 @@
     }
 
     .error-logo {
-      width: 60px;
-      height: 60px;
+      width: 76px;
+      height: 76px;
       object-fit: contain;
       margin: 0 auto 0.65rem auto;
       display: block;
@@ -106,7 +106,7 @@
 
     p {
       color: var(--muted);
-      font-weight: 500;
+      font-weight: 700;
       font-size: 0.92rem;
       margin-bottom: 1.35rem;
     }
@@ -147,7 +147,7 @@
 
     .nav-card-desc {
       font-size: 0.81rem;
-      font-weight: 500;
+      font-weight: 700;
       color: var(--muted);
     }
 
@@ -155,21 +155,10 @@
       margin-top: 1.25rem;
       padding-top: 0.95rem;
       border-top: 1px solid var(--border);
-      font-size: 0.81rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      letter-spacing: 0.035em;
-      word-spacing: 0.12em;
+      letter-spacing: 0.025em;
       color: var(--muted);
-    }
-
-    .footer-note a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 800;
-    }
-
-    .footer-note a:hover {
-      text-decoration: underline;
     }
 
     /* Compact adjustments for mobile & short viewports */
@@ -184,8 +173,8 @@
       }
 
       .error-logo {
-        width: 48px;
-        height: 48px;
+        width: 58px;
+        height: 58px;
         margin-bottom: 0.45rem;
       }
 
@@ -205,14 +194,14 @@
       .footer-note {
         margin-top: 0.95rem;
         padding-top: 0.75rem;
-        font-size: 0.76rem;
+        font-size: 0.72rem;
       }
     }
 
     @media (max-height: 540px) {
       .error-logo {
-        width: 40px;
-        height: 40px;
+        width: 46px;
+        height: 46px;
         margin-bottom: 0.35rem;
       }
 
@@ -237,8 +226,8 @@
     <span class="code-badge">ERROR 404</span>
     <h1>Subsystem Not Found</h1>
     <p>
-      The root domain and invalid routes do not host documentation directly.
-      Choose a subsystem book below to jump into the VEX IQ engineering guides.
+      Looks like you drove outside the field perimeter. Nothing exists here,
+      so select a subsystem book below to get back to the VEX IQ engineering guides.
     </p>
 
     <div class="links-grid">
@@ -260,8 +249,7 @@
     </div>
 
     <div class="footer-note">
-      Subsystems Wiki &nbsp;&middot;&nbsp;
-      <a id="env-switch" href="/beta/drivetrains/">Switch to Beta Staging</a>
+      Copyright (c) 2026 Subsystems Wiki (Sushanth Dhilipvenkatesh). All rights reserved.
     </div>
   </main>
 
@@ -269,9 +257,6 @@
     if (window.location.pathname.startsWith('/beta')) {
       document.getElementById('link-drivetrains').href = '/beta/drivetrains/';
       document.getElementById('link-intakes').href = '/beta/intakes/';
-      const envSwitch = document.getElementById('env-switch');
-      envSwitch.href = '/drivetrains/';
-      envSwitch.textContent = 'Switch to Live Production';
     }
   </script>
 </body>
