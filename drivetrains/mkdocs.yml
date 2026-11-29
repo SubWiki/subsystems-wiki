@@ -63,7 +63,7 @@ extra_javascript:
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra_css:
-  - stylesheets/styles.css
+  - stylesheets/extra.css
 
 nav:
   - Overview: index.md
