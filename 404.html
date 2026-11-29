@@ -11,7 +11,7 @@
       --bg: #3f51b5;
       --card-bg: #ffffff;
       --text: rgba(0, 0, 0, 0.87);
-      --muted: rgba(0, 0, 0, 0.6);
+      --muted: rgba(0, 0, 0, 0.65);
       --border: rgba(0, 0, 0, 0.12);
       --accent: #3f51b5;
       --badge-bg: rgba(63, 81, 181, 0.12);
@@ -26,7 +26,7 @@
         --bg: #3f51b5;
         --card-bg: #262a34;
         --text: rgba(255, 255, 255, 0.92);
-        --muted: rgba(255, 255, 255, 0.65);
+        --muted: rgba(255, 255, 255, 0.7);
         --border: rgba(255, 255, 255, 0.12);
         --accent: #7986cb;
         --badge-bg: rgba(121, 134, 203, 0.2);
@@ -42,73 +42,80 @@
       padding: 0;
     }
 
+    html, body {
+      height: 100%;
+    }
+
     body {
       font-family: "Century Gothic", CenturyGothic, AppleGothic, "URW Gothic L", Futura, sans-serif;
+      font-weight: 500;
       background-color: var(--bg);
       color: var(--text);
-      min-height: 100vh;
+      height: 100dvh;
+      max-height: 100dvh;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.5rem;
-      line-height: 1.6;
+      padding: 1rem;
+      line-height: 1.45;
     }
 
     .container {
-      max-width: 560px;
+      max-width: 540px;
       width: 100%;
+      max-height: calc(100dvh - 2rem);
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 2.5rem 2rem;
+      padding: 1.75rem 1.75rem;
       box-shadow: var(--shadow);
       text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
 
     .error-logo {
-      width: 72px;
-      height: 72px;
+      width: 60px;
+      height: 60px;
       object-fit: contain;
-      margin: 0 auto 1rem auto;
+      margin: 0 auto 0.65rem auto;
       display: block;
     }
 
     .code-badge {
       display: inline-block;
+      align-self: center;
       background: var(--badge-bg);
       color: var(--badge-text);
-      font-weight: 700;
-      font-size: 0.85rem;
+      font-weight: 800;
+      font-size: 0.8rem;
       letter-spacing: 0.08em;
-      padding: 0.3rem 0.85rem;
+      padding: 0.25rem 0.8rem;
       border-radius: 999px;
-      margin-bottom: 0.85rem;
+      margin-bottom: 0.6rem;
     }
 
     h1 {
-      font-size: 1.75rem;
+      font-size: 1.6rem;
       font-weight: 700;
-      margin-bottom: 0.65rem;
+      margin-bottom: 0.45rem;
       letter-spacing: -0.01em;
     }
 
     p {
       color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 2rem;
+      font-weight: 500;
+      font-size: 0.92rem;
+      margin-bottom: 1.35rem;
     }
 
     .links-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1rem;
+      gap: 0.85rem;
       text-align: left;
-    }
-
-    @media (max-width: 480px) {
-      .links-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     .nav-card {
@@ -118,7 +125,7 @@
       background-color: var(--subcard-bg);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.15rem 1.25rem;
+      padding: 0.95rem 1.1rem;
       transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
@@ -132,33 +139,95 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-weight: 700;
-      font-size: 1.05rem;
+      font-weight: 800;
+      font-size: 1rem;
       color: var(--accent);
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.2rem;
     }
 
     .nav-card-desc {
-      font-size: 0.84rem;
+      font-size: 0.81rem;
+      font-weight: 500;
       color: var(--muted);
     }
 
     .footer-note {
-      margin-top: 1.75rem;
-      padding-top: 1.25rem;
+      margin-top: 1.25rem;
+      padding-top: 0.95rem;
       border-top: 1px solid var(--border);
-      font-size: 0.82rem;
+      font-size: 0.81rem;
+      font-weight: 600;
+      letter-spacing: 0.035em;
+      word-spacing: 0.12em;
       color: var(--muted);
     }
 
     .footer-note a {
       color: var(--accent);
       text-decoration: none;
-      font-weight: 700;
+      font-weight: 800;
     }
 
     .footer-note a:hover {
       text-decoration: underline;
+    }
+
+    /* Compact adjustments for mobile & short viewports */
+    @media (max-width: 480px) {
+      .links-grid {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+      }
+
+      .container {
+        padding: 1.25rem 1.25rem;
+      }
+
+      .error-logo {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 0.45rem;
+      }
+
+      h1 {
+        font-size: 1.35rem;
+      }
+
+      p {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+      }
+
+      .nav-card {
+        padding: 0.75rem 0.95rem;
+      }
+
+      .footer-note {
+        margin-top: 0.95rem;
+        padding-top: 0.75rem;
+        font-size: 0.76rem;
+      }
+    }
+
+    @media (max-height: 540px) {
+      .error-logo {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 0.35rem;
+      }
+
+      .container {
+        padding: 1rem 1.25rem;
+      }
+
+      p {
+        margin-bottom: 0.85rem;
+      }
+
+      .footer-note {
+        margin-top: 0.85rem;
+        padding-top: 0.65rem;
+      }
     }
   </style>
 </head>
@@ -191,7 +260,7 @@
     </div>
 
     <div class="footer-note">
-      Subsystems Wiki &middot;
+      Subsystems Wiki &nbsp;&middot;&nbsp;
       <a id="env-switch" href="/beta/drivetrains/">Switch to Beta Staging</a>
     </div>
   </main>
