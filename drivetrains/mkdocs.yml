@@ -4,7 +4,7 @@ site_url: https://subwiki-drivetrains.readthedocs.io/en/latest/
 
 theme:
   name: material
-  logo: assets/favicon.png
+  logo: assets/logo.png
   favicon: assets/favicon.png
   palette:
     - media: "(prefers-color-scheme: dark)"
