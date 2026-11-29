@@ -11,7 +11,7 @@
       --bg: #3f51b5;
       --card-bg: #ffffff;
       --text: rgba(0, 0, 0, 0.87);
-      --muted: rgba(0, 0, 0, 0.62);
+      --muted: rgba(0, 0, 0, 0.74);
       --border: rgba(0, 0, 0, 0.12);
       --accent: #3f51b5;
       --badge-bg: rgba(63, 81, 181, 0.12);
@@ -26,7 +26,7 @@
         --bg: #3f51b5;
         --card-bg: #262a34;
         --text: rgba(255, 255, 255, 0.92);
-        --muted: rgba(255, 255, 255, 0.66);
+        --muted: rgba(255, 255, 255, 0.78);
         --border: rgba(255, 255, 255, 0.12);
         --accent: #7986cb;
         --badge-bg: rgba(121, 134, 203, 0.2);
@@ -89,7 +89,7 @@
       align-self: center;
       background: var(--badge-bg);
       color: var(--badge-text);
-      font-weight: 800;
+      font-weight: 700;
       font-size: 0.8rem;
       letter-spacing: 0.08em;
       padding: 0.25rem 0.8rem;
@@ -107,7 +107,9 @@
     p {
       color: var(--muted);
       font-weight: 400;
-      font-size: 0.92rem;
+      -webkit-text-stroke: 0.35px currentColor;
+      letter-spacing: 0.015em;
+      font-size: 0.93rem;
       margin-bottom: 1.35rem;
     }
 
@@ -139,15 +141,17 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-weight: 800;
+      font-weight: 700;
       font-size: 1rem;
       color: var(--accent);
       margin-bottom: 0.2rem;
     }
 
     .nav-card-desc {
-      font-size: 0.81rem;
+      font-size: 0.82rem;
       font-weight: 400;
+      -webkit-text-stroke: 0.3px currentColor;
+      letter-spacing: 0.012em;
       color: var(--muted);
     }
 
@@ -156,7 +160,8 @@
       padding-top: 0.95rem;
       border-top: 1px solid var(--border);
       font-size: 0.78rem;
-      font-weight: 600;
+      font-weight: 400;
+      -webkit-text-stroke: 0.25px currentColor;
       letter-spacing: 0.025em;
       color: var(--muted);
     }
