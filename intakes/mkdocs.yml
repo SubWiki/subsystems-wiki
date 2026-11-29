@@ -4,7 +4,7 @@ site_url: https://subsystems-wiki.pages.dev/intakes/
 
 theme:
   name: material
-  logo: assets/favicon.png
+  logo: assets/logo.png
   favicon: assets/favicon.png
   palette:
     - media: "(prefers-color-scheme: dark)"
