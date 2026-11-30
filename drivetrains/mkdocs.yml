@@ -37,13 +37,16 @@ theme:
     - content.footnote.tooltips
 
 markdown_extensions:
+  - abbr
   - admonition
   - attr_list
   - footnotes
   - md_in_html
   - pymdownx.details
   - pymdownx.inlinehilite
-  - pymdownx.snippets
+  - pymdownx.snippets:
+      auto_append:
+        - includes/abbreviations.md
   - pymdownx.superfences
   - pymdownx.mark
   - pymdownx.arithmatex:
