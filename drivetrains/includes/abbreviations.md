@@ -1,6 +1,6 @@
 
 
-*[RECF]: Robotics Education & Competition Foundation, the non-profit organization that manages VEX IQ and VEX V5 competitions.
+*[RECF]: Robotics Education & Competition Foundation, the non-profit organization that manages the RECF Robotics Competition(s).
 *[VIQRC]: VEX IQ Robotics Competition, the official competition program for elementary and middle school VEX IQ teams.
 *[CAD]: Computer-Aided Design, 3D modeling software (such as SnapCAD, LDCad, or Fusion 360) used to plan and test robot assemblies digitally.
 *[CoG]: Center of Gravity, the average location of a robot's weight; a higher CoG increases tipping risk during sudden stops or sharp turns.
@@ -10,8 +10,6 @@
 *[ground clearance]: The vertical distance between the lowest part of the robot's chassis and the field tiles, dictating what obstacles the robot can drive over.
 *[wheelbase]: The distance between the front and rear axles (or left and right wheels) of a drivetrain, affecting stability and turning radius.
 *[wheelbases]: The distances between the front and rear axles (or left and right wheels) of drivetrains, affecting stability and turning radius.
-*[omni wheel]: A wheel with small perpendicular rollers around its circumference that allows effortless sideways sliding for smooth turning or strafing.
-*[omni wheels]: Wheels with small perpendicular rollers around their circumference that allow effortless sideways sliding for smooth turning or strafing.
 *[omni-wheel]: A wheel with small perpendicular rollers around its circumference that allows effortless sideways sliding for smooth turning or strafing.
 *[omni-wheels]: Wheels with small perpendicular rollers around their circumference that allow effortless sideways sliding for smooth turning or strafing.
 *[traction wheel]: A high-grip rubber wheel designed to maximize forward pushing force and resist sideways pushing from other robots.
