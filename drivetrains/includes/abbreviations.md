@@ -1,3 +1,5 @@
+
+
 *[RECF]: Robotics Education & Competition Foundation, the non-profit organization that manages VEX IQ and VEX V5 competitions.
 *[VIQRC]: VEX IQ Robotics Competition, the official competition program for elementary and middle school VEX IQ teams.
 *[CAD]: Computer-Aided Design, 3D modeling software (such as SnapCAD, LDCad, or Fusion 360) used to plan and test robot assemblies digitally.
