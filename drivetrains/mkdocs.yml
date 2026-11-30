@@ -35,7 +35,6 @@ theme:
     - content.tabs.link
     - content.tooltips
     - content.footnote.tooltips
-    - header.autohide
 
 markdown_extensions:
   - admonition
