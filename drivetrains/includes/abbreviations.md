@@ -1,6 +1,7 @@
 
 
 *[RECF]: Robotics Education & Competition Foundation, the non-profit organization that manages the RECF Robotics Competition(s).
+*[VEX Robotics]: VEX Robotics Competition, the official competition program for elementary, middle school, highschool, and graduates.
 *[VIQRC]: VEX IQ Robotics Competition, the official competition program for elementary and middle school VEX IQ teams.
 *[CAD]: Computer-Aided Design, 3D modeling software (such as SnapCAD, LDCad, or Fusion 360) used to plan and test robot assemblies digitally.
 *[CoG]: Center of Gravity, the average location of a robot's weight; a higher CoG increases tipping risk during sudden stops or sharp turns.
@@ -20,7 +21,7 @@
 *[strafe]: Moving directly sideways without changing the robot's heading or orientation.
 *[strafing]: Moving directly sideways without changing the robot's heading or orientation.
 *[thermal throttling]: Automatic power reduction by a VEX IQ Smart Motor's internal firmware when it overheats under sustained heavy load.
-*[inertial]: Inertial Sensor, an internal sensor (built into the 2nd Gen Brain or standalone) that measures heading, rotation angle, and acceleration.
+*[inertial]: Inertial Sensor, an internal sensor (built into the 2nd Gen Brain or standalone for 1st Gen Brain) that measures heading, rotation angle, and acceleration.
 *[rotation sensor]: A sensor that measures exact shaft angle and rotational speed (RPM) for precise autonomous movements.
 *[rotation sensors]: Sensors that measure exact shaft angle and rotational speed (RPM) for precise autonomous movements.
 *[200mm]: 200mm Travel Wheel, the standard medium-sized VEX IQ wheel, meaning one full rotation travels 200 millimeters (~7.87 inches) across the field.
