@@ -45,6 +45,9 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.inlinehilite
   - pymdownx.snippets:
+      base_path:
+        - drivetrains
+      check_paths: true
       auto_append:
         - includes/abbreviations.md
   - pymdownx.superfences
