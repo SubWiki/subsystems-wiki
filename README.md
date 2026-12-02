@@ -46,12 +46,18 @@ A free, all-in-one **VEX IQ Robotics Competition (VIQRC)** wiki created so stude
 > 
 > ```text
 > .
-> ├── mkdocs.yml                  # Global MkDocs Material configuration & plugins
+> ├── mkdocs.yml
+> ├── 404.html
+> ├── error.png
+> ├── _headers
 > ├── drivetrains/
-> │   ├── includes/
-> │   │   └── abbreviations.md    # Auto-injected glossary terms & hover tooltips
-> │   └── stylesheets/
-> │       └── extra.css           # Custom theme styling (admonitions, tables, footnotes)
+> │   ├── mkdocs.yml
+> │   └── includes/
+> │       └── abbreviations.md
+> ├── intakes/
+> │   ├── mkdocs.yml
+> │   └── includes/
+> │       └── abbreviations.md
 > └── README.md
 > ```
 
